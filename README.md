@@ -236,6 +236,32 @@ The minimum set of skills, plugins and MCP servers to build a professional web a
 ## Trending (auto)
 
 <!-- TRENDING:START -->
+_Auto-detected weekly (new repos from the last 30 days, ≥ 500 ⭐). Not reviewed: promote the good ones to a proper section. Last update: 2026-11-30._
+
+**Web Development**
+
+- [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) - Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and…. ⭐ 1.1k
+- [opencoredev/islandcn](https://github.com/opencoredev/islandcn) - The open-source Dynamic Island for React, installed with shadcn. ⭐ 875
+
+**Cybersecurity**
+
+- [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) - Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9…. ⭐ 923
+- [1337isnot1337/DOPPLERGEIST](https://github.com/1337isnot1337/DOPPLERGEIST) - Python tool for aircraft Doppler audio geolocation using historical ADS-B flight data (Source-available). ⭐ 807
+- [nukeratframework/nukerat](https://github.com/nukeratframework/nukerat) - A post exploitation framework / C2 for advanced Red Team operations. ⭐ 606
+
+**AI & LLMs**
+
+- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) - Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your…. ⭐ 5.1k
+- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) - Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live…. ⭐ 4.1k
+- [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) - Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup,…. ⭐ 3.0k
+- [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) - Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server. ⭐ 2.8k
+- [Sandflow-ai/sand3d](https://github.com/Sandflow-ai/sand3d) - 3D modeling in Python, built for LLMs. ⭐ 2.4k
+
+**Agent Skills & MCP**
+
+- [XinaTian/MROffice](https://github.com/XinaTian/MROffice) - MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents,…. ⭐ 6.1k
+- [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) - Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token…. ⭐ 2.9k
+- [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm) - Agent skill that steers the model away from its first, most average pick in creative work: names, ideas,…. ⭐ 1.0k
 <!-- TRENDING:END -->
 
 ---
