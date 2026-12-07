@@ -236,6 +236,36 @@ El conjunto mínimo de skills, plugins y servidores MCP para construir una app w
 ## Tendencias (auto)
 
 <!-- TRENDING:START -->
+_Detectados automáticamente cada semana (repos nuevos de los últimos 30 días, ≥ 500 ⭐). Sin revisar: pasa los buenos a su sección. Última actualización: 2026-12-07._
+
+**Desarrollo web**
+
+- [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) - Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and…. ⭐ 3.3k
+- [opencoredev/islandcn](https://github.com/opencoredev/islandcn) - The open-source Dynamic Island for React, installed with shadcn. ⭐ 891
+- [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) - Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths.…. ⭐ 745
+
+**Ciberseguridad**
+
+- [failsafe-security/artex](https://github.com/failsafe-security/artex) - Autonomous multi-agent AI pentester that proves real exploits — the leading audited, source-built English…. ⭐ 1.2k
+- [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) - Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9…. ⭐ 1.1k
+- [lizTheDeveloper/flyover-scrub](https://github.com/lizTheDeveloper/flyover-scrub) - Remove aircraft Doppler signatures from audio/video so recordings can't be geolocated from flyovers. Includes…. ⭐ 517
+
+**IA y LLMs**
+
+- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP…. ⭐ 12.6k
+- [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) - Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your…. ⭐ 6.9k
+- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) - Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single…. ⭐ 6.6k
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the…. ⭐ 5.6k
+- [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) - 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code. ⭐ 5.2k
+- [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) - Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server. ⭐ 3.6k
+- [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) - Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup,…. ⭐ 3.3k
+
+**Skills de agentes y MCP**
+
+- [XinaTian/MROffice](https://github.com/XinaTian/MROffice) - MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft…. ⭐ 5.1k
+- [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) - Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token…. ⭐ 4.6k
+- [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 297 live works (every…. ⭐ 2.1k
+- [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm) - Agent skill that steers the model away from its first, most average pick in creative work: names, ideas,…. ⭐ 1.3k
 <!-- TRENDING:END -->
 
 ---
